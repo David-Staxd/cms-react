@@ -5,7 +5,7 @@
   "dependencies": {
     "@apollo/client": "^3.9.7",
     "@hubspot/cms-components": "latest",
-    "axios": "^1.6.8",
+    "axios": "^1.13.5",
     "graphql": "^16.8.1",
     "graphql-request": "^6.1.0",
     "node-fetch": "^3.3.2",
